@@ -47,8 +47,6 @@ live immédiatement. Détails complets dans **`DEPLOY-LIVE.md`**.
 
 ## Admin
 Accès discret : **`/admin-pivus`**.
-- **Mode EN DIRECT** : mot de passe = la variable `ADMIN_PASSWORD` que tu définis sur Netlify.
-- **Mode LOCAL** : identifiant `admin` / mot de passe `Pivus!2026` (à changer, voir `ADMIN-README.md`).
 
 En mode édition, **tout le texte** est modifiable : titres, paragraphes, boutons,
 et le pied de page (e-mail, téléphone, adresse). La barre du bas indique le mode
