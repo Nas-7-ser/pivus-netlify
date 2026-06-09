@@ -1,0 +1,3 @@
+# Redirections Netlify
+# L'accès admin discret /admin-pivus sert la page d'accueil (SPA).
+/admin-pivus   /index.html   200
